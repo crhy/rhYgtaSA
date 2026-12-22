@@ -24,7 +24,7 @@ Work in the tree, **not yet run in game**. Player-facing consequences are in
 [docs/RELEASE-NOTES-next.md](docs/RELEASE-NOTES-next.md); what each of rhY's reported findings is
 waiting on is [docs/STATUS.md](docs/STATUS.md).
 
-### Tools — archives can no longer write outside their folder (#2)
+### Tools — archives can no longer write outside their folder (#2, `efd17a6`)
 
 - **Fixed: `tools/img_unpack.py` trusted the names inside an archive.** An entry called `../x` or an absolute path was
   written outside the chosen folder, and an existing symlink was followed. Names, table and payload ranges are now all
@@ -1677,7 +1677,7 @@ tonnemapper's floor lift in it (n16 removed that lever), while n22's `day_ev=-0.
   `9ba6e08` (the n03 commit itself, which n03 could not name from inside its own commit). The n03
   heading now carries its hash. Same class of failure n03 itself fixed for `9b98f96`.
 
-### Night ambient (n24) — at night every photon comes from a source you could point at
+### Night ambient (n24) — at night every photon comes from a source you could point at (`8ff59b8`)
 
 rhY, 2026-11-12c findings **V1** (a fake flat night ambient everywhere — "light from no source"),
 **V3** (exposure changes with view direction) and **V4** (the sea and the pier underside glow teal by
