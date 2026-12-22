@@ -24,6 +24,12 @@ Work in the tree, **not yet run in game**. Player-facing consequences are in
 [docs/RELEASE-NOTES-next.md](docs/RELEASE-NOTES-next.md); what each of rhY's reported findings is
 waiting on is [docs/STATUS.md](docs/STATUS.md).
 
+### Tools — archives can no longer write outside their folder (#2)
+
+- **Fixed: `tools/img_unpack.py` trusted the names inside an archive.** An entry called `../x` or an absolute path was
+  written outside the chosen folder, and an existing symlink was followed. Names, table and payload ranges are now all
+  checked before anything is written; valid archives extract as before and later duplicates still win.
+
 ### Lighting (s28) — the whole world changed its lighting at once (`129f2aa`)
 
 - **Fixed (s28): every lighting change was one frame wide, whatever the cause.** Measured over the

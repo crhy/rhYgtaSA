@@ -70,6 +70,8 @@ class ChangelogCoverage(unittest.TestCase):
         """The failed/* and wip/* branches are the easy ones to forget."""
         refs = git("for-each-ref", "--format=%(refname:short)",
                    "refs/heads/failed", "refs/heads/wip").split()
+        if not refs:
+            self.skipTest("the parked branches only exist in rhY's own checkout, not in a fresh clone")
         self.assertGreaterEqual(len(refs), 3, "expected the parked branches to still exist")
         missing = []
         for ref in refs:
