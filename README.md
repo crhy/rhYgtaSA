@@ -14,7 +14,8 @@ free-VRAM check — is done by the scripts in this repo.
 
 This repo contains **only our fixes** (patches, an `.asi` plugin, helper scripts, tools, launcher).
 It does not include the game, NVIDIA's Remix runtime, or GTASA-Remix's assets — get those from their
-original sources. Our code is MIT; see [THIRD_PARTY.md](THIRD_PARTY.md) and
+original sources. Our code is under the rhY License 1.0 ([LICENSE](LICENSE)); see
+[THIRD_PARTY.md](THIRD_PARTY.md) and
 [docs/MODS-REPLACED.md](docs/MODS-REPLACED.md) for what is installed and what our plugin replaces.
 What changed over time is in [CHANGELOG.md](CHANGELOG.md), release by release; what the newest build
 means for you as a player is [docs/RELEASE-NOTES-next.md](docs/RELEASE-NOTES-next.md).
@@ -521,8 +522,8 @@ or fetch, with its author:
 
 MixMods and LibertyCity files are free to use but **not** to re-upload, so they are linked, never
 mirrored — [deps/manifest.json](deps/manifest.json) records the licence of every one of them.
-Our fixes are MIT licensed; patched GTASA-Remix files remain © Hemry under MIT — see
-[THIRD_PARTY.md](THIRD_PARTY.md).
+Our fixes are under the rhY License 1.0 ([LICENSE](LICENSE)); patched GTASA-Remix files remain
+© Hemry under MIT ([LICENSES/MIT.txt](LICENSES/MIT.txt)) — see [THIRD_PARTY.md](THIRD_PARTY.md).
 
 ## Working on the plugin
 
