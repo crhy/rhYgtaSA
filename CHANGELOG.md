@@ -24,6 +24,14 @@ Work in the tree, **not yet run in game**. Player-facing consequences are in
 [docs/RELEASE-NOTES-next.md](docs/RELEASE-NOTES-next.md); what each of rhY's reported findings is
 waiting on is [docs/STATUS.md](docs/STATUS.md).
 
+### Licence — the project is under the rhY License 1.0 (`a8e74bb`)
+
+- **Changed: our own code is now under the rhY License 1.0** (a modified GPL 3 with a GPL-3-or-later
+  fallback), replacing the MIT text. The old MIT text moves to [LICENSES/MIT.txt](LICENSES/MIT.txt)
+  because the patched GTASA-Remix files remain © Hemry under MIT; [THIRD_PARTY.md](THIRD_PARTY.md)
+  and the mod licences in [deps/manifest.json](deps/manifest.json) are unchanged. README names the
+  new licence. No code, test or script logic changed.
+
 ### Tools — archives can no longer write outside their folder (#2, `efd17a6`)
 
 - **Fixed: `tools/img_unpack.py` trusted the names inside an archive.** An entry called `../x` or an absolute path was
